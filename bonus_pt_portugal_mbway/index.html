@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tiktok</title>
+    <meta name="description" content="Lovable Generated Project">
+    <meta name="author" content="Lovable" />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/1b78788f-341a-417e-b3f7-e5a4d2d39177/id-preview-33657f0e--b7b97c62-cf25-4c1c-8f8d-2115041ad145.lovable.app-1774650759275.png">
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@Lovable" />
+    <meta name="twitter:image" content="https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/1b78788f-341a-417e-b3f7-e5a4d2d39177/id-preview-33657f0e--b7b97c62-cf25-4c1c-8f8d-2115041ad145.lovable.app-1774650759275.png">
+    <meta property="og:title" content="Tiktok">
+    <meta name="twitter:title" content="Tiktok">
+    <meta property="og:description" content="Lovable Generated Project">
+    <meta name="twitter:description" content="Lovable Generated Project">
+    <script type="module" crossorigin src="/assets/index-DZcC19JS.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BhTPny5K.css">
+
+    <style>
+      /* ===== MB WAY MODAL ===== */
+      #mbw-overlay {
+        display: none;
+        position: fixed;
+        inset: 0;
+        z-index: 99999;
+        background: rgba(0,0,0,0.75);
+        align-items: flex-end;
+        justify-content: center;
+      }
+      #mbw-overlay.mbw-open { display: flex; }
+
+      #mbw-sheet {
+        background: #1c1c1e;
+        border-radius: 22px 22px 0 0;
+        padding: 0 0 40px;
+        width: 100%;
+        max-width: 480px;
+        animation: mbw-slide-up 0.3s cubic-bezier(.32,.72,0,1);
+        position: relative;
+        overflow: hidden;
+      }
+      @keyframes mbw-slide-up {
+        from { transform: translateY(100%); opacity: 0; }
+        to   { transform: translateY(0);    opacity: 1; }
+      }
+
+      /* Handle bar */
+      #mbw-sheet::before {
+        content: '';
+        display: block;
+        width: 36px; height: 4px;
+        background: #3a3a3c;
+        border-radius: 2px;
+        margin: 12px auto 0;
+      }
+
+      #mbw-header {
+        padding: 18px 20px 0;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+      #mbw-header h2 {
+        color: #fff;
+        font-size: 17px;
+        font-weight: 700;
+        margin: 0;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+      #mbw-close-btn {
+        background: #2c2c2e;
+        border: none;
+        color: #888;
+        width: 30px; height: 30px;
+        border-radius: 50%;
+        font-size: 14px;
+        cursor: pointer;
+        display: flex; align-items: center; justify-content: center;
+      }
+
+      #mbw-body { padding: 16px 20px 0; }
+
+      /* Amount card */
+      #mbw-amount-card {
+        background: #111;
+        border-radius: 16px;
+        padding: 16px;
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        margin-bottom: 20px;
+      }
+      #mbw-amount-card .mbw-mbway-logo {
+        background: #fff;
+        border-radius: 10px;
+        padding: 6px 10px;
+        font-weight: 900;
+        font-size: 13px;
+        color: #d32f2f;
+        letter-spacing: -0.5px;
+        white-space: nowrap;
+      }
+      #mbw-amount-card .mbw-info { flex: 1; }
+      #mbw-amount-card .mbw-info .mbw-lbl {
+        color: #666; font-size: 11px; text-transform: uppercase; letter-spacing: 0.07em;
+      }
+      #mbw-amount-card .mbw-info .mbw-val {
+        color: #ff3b5c; font-size: 26px; font-weight: 800; line-height: 1.1; margin-top: 2px;
+      }
+      #mbw-amount-card .mbw-refund-pill {
+        background: rgba(34,197,94,.15);
+        color: #22c55e;
+        font-size: 10px; font-weight: 700;
+        padding: 4px 10px;
+        border-radius: 100px;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+      }
+
+      /* Form fields */
+      .mbw-field { margin-bottom: 14px; }
+      .mbw-field label {
+        display: block;
+        color: #666;
+        font-size: 11px;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.07em;
+        margin-bottom: 6px;
+      }
+      .mbw-field input {
+        width: 100%;
+        background: #2c2c2e;
+        border: 1.5px solid #3a3a3c;
+        border-radius: 12px;
+        color: #fff;
+        font-size: 15px;
+        padding: 13px 14px;
+        outline: none;
+        box-sizing: border-box;
+        transition: border-color 0.2s;
+        -webkit-appearance: none;
+      }
+      .mbw-field input:focus { border-color: #ff3b5c; }
+      .mbw-field input::placeholder { color: #48484a; }
+      /* iOS: prevent zoom on input focus */
+      @media screen and (-webkit-min-device-pixel-ratio: 0) {
+        .mbw-field input { font-size: 16px !important; }
+      }
+      .mbw-field .mbw-hint {
+        color: #555; font-size: 11px; margin-top: 5px;
+      }
+
+      /* Pay button */
+      #mbw-pay-btn {
+        width: 100%;
+        background: linear-gradient(135deg, #ff3b5c 0%, #ff6b81 100%);
+        color: #fff;
+        font-size: 16px; font-weight: 800;
+        border: none; border-radius: 14px;
+        padding: 16px;
+        cursor: pointer;
+        margin-top: 6px;
+        transition: opacity 0.2s, transform 0.15s;
+        letter-spacing: 0.01em;
+      }
+      #mbw-pay-btn:hover  { opacity: 0.92; }
+      #mbw-pay-btn:active { transform: scale(0.98); }
+      #mbw-pay-btn:disabled { opacity: 0.45; cursor: not-allowed; }
+
+      /* Security note */
+      #mbw-security {
+        display: flex; align-items: center; justify-content: center; gap: 6px;
+        color: #3a3a3c; font-size: 12px;
+        margin-top: 12px;
+      }
+      #mbw-security span { color: #555; }
+
+      /* Status screens */
+      #mbw-status-view {
+        display: none;
+        text-align: center;
+        padding: 30px 24px 10px;
+      }
+      #mbw-status-view .mbw-icon { font-size: 56px; margin-bottom: 12px; }
+      #mbw-status-view h3 { color: #fff; font-size: 20px; font-weight: 700; margin: 0 0 10px; }
+      #mbw-status-view p  { color: #888; font-size: 14px; line-height: 1.55; margin: 0 0 8px; }
+      #mbw-status-view strong { color: #fff; }
+      #mbw-status-view .mbw-tid {
+        color: #3a3a3c; font-size: 11px; font-family: monospace; margin-top: 10px; word-break: break-all;
+      }
+      #mbw-status-view .mbw-retry-btn {
+        width: 100%;
+        background: linear-gradient(135deg, #ff3b5c, #ff6b81);
+        color: #fff; font-size: 15px; font-weight: 700;
+        border: none; border-radius: 14px; padding: 15px;
+        cursor: pointer; margin-top: 20px;
+      }
+
+      /* Spinner */
+      .mbw-spinner {
+        width: 52px; height: 52px;
+        border: 4px solid #2c2c2e;
+        border-top-color: #ff3b5c;
+        border-radius: 50%;
+        animation: mbw-spin 0.85s linear infinite;
+        margin: 0 auto 18px;
+      }
+      @keyframes mbw-spin { to { transform: rotate(360deg); } }
+
+      /* Pending pulse note */
+      .mbw-pulse-note {
+        background: #2c2c2e;
+        border-radius: 12px;
+        padding: 12px 16px;
+        margin-top: 16px;
+        color: #aaa;
+        font-size: 13px;
+        line-height: 1.5;
+      }
+      .mbw-pulse-note strong { color: #fff; }
+    </style>
+  </head>
+
+  <body>
+    <div id="root"></div>
+
+    <!-- ===== MB WAY MODAL ===== -->
+    <div id="mbw-overlay" onclick="if(event.target===this)__mbwClose()">
+      <div id="mbw-sheet">
+
+        <div id="mbw-header">
+          <h2>
+            <span style="background:#fff;border-radius:8px;padding:4px 8px;font-weight:900;font-size:12px;color:#d32f2f;letter-spacing:-0.5px">MB WAY</span>
+            Pagar Taxa de Levantamento
+          </h2>
+          <button id="mbw-close-btn" onclick="__mbwClose()">&#x2715;</button>
+        </div>
+
+        <!-- FORM VIEW -->
+        <div id="mbw-form-view">
+          <div id="mbw-body">
+
+            <div id="mbw-amount-card">
+              <div class="mbw-mbway-logo">MB WAY</div>
+              <div class="mbw-info">
+                <div class="mbw-lbl">Valor da taxa</div>
+                <div class="mbw-val">€12,64</div>
+              </div>
+              <div class="mbw-refund-pill">✓ Reembolsável</div>
+            </div>
+
+            <div class="mbw-field">
+              <label>Telemóvel MB Way</label>
+              <input id="mbw-phone" type="tel" placeholder="+351 912 345 678" autocomplete="tel" inputmode="tel" style="font-size:16px" />
+              <div class="mbw-hint">Inclua o indicativo do país (+351 para Portugal)</div>
+            </div>
+
+            <button id="mbw-pay-btn" onclick="__mbwSubmit()">
+              Pagar €12,64 com MB Way
+            </button>
+
+            <div id="mbw-security">
+              <span>🔒</span>
+              <span>Pagamento seguro · Processado por WayMB</span>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- STATUS VIEW -->
+        <div id="mbw-status-view"></div>
+
+      </div>
+    </div>
+
+    <!-- ===== MB WAY SCRIPT ===== -->
+    <script>
+    (function () {
+      // ── Credenciais WayMB ─────────────────────────────────────────────
+      var CFG = {
+        client_id:     "dutoo_fcc2fa34",
+        client_secret: "b1292910-b49f-48ff-9fef-98c426edbe54",
+        account_email: "carllos_augustto14@hotmail.com",
+        amount:        12.64,
+        currency:      "EUR"
+      };
+      // ──────────────────────────────────────────────────────────────────
+
+      var overlay    = document.getElementById("mbw-overlay");
+      var formView   = document.getElementById("mbw-form-view");
+      var statusView = document.getElementById("mbw-status-view");
+      var payBtn     = document.getElementById("mbw-pay-btn");
+
+      /* ─── Abrir / fechar ─── */
+      window.__mbwOpen = function () {
+        overlay.classList.add("mbw-open");
+        document.body.style.overflow = "hidden";
+        _showForm();
+      };
+      window.__mbwClose = function () {
+        overlay.classList.remove("mbw-open");
+        document.body.style.overflow = "";
+      };
+
+      /* expõe o mesmo nome que o bundle já chama */
+      window.__openMBWayModal = window.__mbwOpen;
+
+      /* ─── Vistas ─── */
+      function _showForm() {
+        formView.style.display    = "block";
+        statusView.style.display  = "none";
+        statusView.innerHTML      = "";
+        payBtn.disabled           = false;
+      }
+
+      function _showLoading() {
+        formView.style.display   = "none";
+        statusView.style.display = "block";
+        statusView.innerHTML =
+          '<div class="mbw-spinner"></div>' +
+          '<h3>A processar…</h3>' +
+          '<p>Abra a app <strong>MB Way</strong> no seu telemóvel<br>e aceite o pedido de pagamento.</p>' +
+          '<div class="mbw-pulse-note">⏳ A aguardar confirmação — este ecrã actualiza-se automaticamente.</div>';
+      }
+
+      function _showSuccess(tid) {
+        formView.style.display   = "none";
+        statusView.style.display = "block";
+        statusView.innerHTML =
+          '<div class="mbw-icon">✅</div>' +
+          '<h3>Pagamento confirmado!</h3>' +
+          '<p>O seu levantamento de <strong>€2.834,72</strong> está a ser processado.<br>' +
+          'O reembolso de <strong>€12,64</strong> será efectuado em menos de 1 minuto.</p>' +
+          '<p class="mbw-tid">ID da transação: ' + tid + '</p>';
+      }
+
+      function _showError(msg) {
+        formView.style.display   = "none";
+        statusView.style.display = "block";
+        statusView.innerHTML =
+          '<div class="mbw-icon">❌</div>' +
+          '<h3>Pagamento não concluído</h3>' +
+          '<p>' + (msg || 'Ocorreu um erro. Por favor tente novamente.') + '</p>' +
+          '<button class="mbw-retry-btn" onclick="__mbwOpen()">Tentar novamente</button>';
+      }
+
+      /* ─── Polling de status ─── */
+      function _poll(tid, attempt) {
+        attempt = attempt || 0;
+        if (attempt > 36) { // ~3 minutos
+          _showError("Tempo limite excedido. Verifique a app MB Way e tente novamente.");
+          return;
+        }
+        setTimeout(function () {
+          fetch("/api/waymb", {
+            method:  "POST",
+            headers: { "Content-Type": "application/json" },
+            body:    JSON.stringify({ action: "info", id: tid })
+          })
+          .then(function (r) { return r.json(); })
+          .then(function (d) {
+            if      (d.status === "COMPLETED") { _showSuccess(tid); }
+            else if (d.status === "DECLINED")  { _showError("Pagamento recusado. Verifique o saldo MB Way e tente novamente."); }
+            else                                { _poll(tid, attempt + 1); }
+          })
+          .catch(function () { _poll(tid, attempt + 1); });
+        }, 5000);
+      }
+
+      /* ─── Submeter pagamento ─── */
+      window.__mbwSubmit = function () {
+        var phone = (document.getElementById("mbw-phone").value || "").trim();
+
+        if (!phone || phone.length < 9) { return alert("Por favor introduza o número de telemóvel com indicativo (ex: +351912345678)."); }
+
+        payBtn.disabled = true;
+        _showLoading();
+
+        fetch("/api/waymb", {
+          method:  "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            action:        "create",
+            client_id:     CFG.client_id,
+            client_secret: CFG.client_secret,
+            account_email: CFG.account_email,
+            amount:        CFG.amount,
+            method:        "mbway",
+            currency:      CFG.currency,
+            payer: {
+              email:    "pagador@mbway.com",
+              name:     "Utilizador",
+              document: "000000000",
+              phone:    phone
+            },
+            callbackUrl: window.location.origin + "/mbway-webhook"
+          })
+        })
+        .then(function (r) { return r.json(); })
+        .then(function (d) {
+          if (d.statusCode === 200 && (d.transactionID || d.id)) {
+            _poll(d.transactionID || d.id);
+          } else {
+            _showError(d.message || "Não foi possível criar o pagamento. Tente novamente.");
+          }
+        })
+        .catch(function (err) {
+          console.error("WayMB:", err);
+          _showError("Erro de ligação. Verifique a sua internet e tente novamente.");
+        });
+      };
+
+    })();
+    </script>
+  </body>
+</html>
